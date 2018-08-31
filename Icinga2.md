@@ -1,0 +1,1 @@
+# **All I've discovered about Icinga2**
